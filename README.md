@@ -1,66 +1,45 @@
-<h2>Hello, I'm @pedrosodre!</h2>
-<p>
-    <em>A fast learner, extremely persistent, and eager to always find the best solutions.</em>
-</p>
+<div align="center">
 
-<div>
-    <img src="https://img.shields.io/github/followers/pedrosodre" alt="Followers on GitHub">
+# Hi, I'm Pedro Sodré 👋
+
+**Staff Software Engineer at [Grupo QuintoAndar](https://www.quintoandar.com.br/)**
+
+_A fast learner, extremely persistent, and eager to always find the best solutions._
+
+[![Website](https://img.shields.io/badge/pedrosodre.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.pedrosodre.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-sodre)
+[![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~pedrosodre)
+[![GitHub followers](https://img.shields.io/github/followers/pedrosodre?style=for-the-badge&logo=github&label=Followers&color=181717)](https://github.com/pedrosodre)
+
 </div>
 
-<hr />
+---
 
-If you have npm installed, run the command bellow to get more details about me and how to get in touch:
+### 💳 Meet me in your terminal
 
-```
+```bash
 npx pedrosodre
 ```
 
-Requires Node.js 22.13+ or 24+.
+An interactive business card with my links and contact info. Requires Node.js 22.13+ or 24+.
 
-<hr />
+---
 
-<h3>Some languages and tools</h3>
+### 🛠️ Languages & tools
 
-<p>Here is few technologies that I like and I'm working with and studying at the moment.</p>
+Technologies I work with day to day and keep studying:
 
-<div>
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/typescript.svg" style="margin:0 8px 0;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/logo-javascript.svg" style="margin:0 8px;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/nodejs-icon.svg" style="margin:0 8px;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/nestjs.svg" style="margin:0 8px;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/react-2.svg" style="margin:0 8px;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" style="margin:0 8px;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/amazon-web-services-2.svg" style="margin:0 8px;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/nginx-1.svg" style="margin:0 8px;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-1.svg" style="margin:0 8px;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/mysql-3.svg" style="margin:0 8px;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/kafka.svg" style="margin:0 8px;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/git-icon.svg" style="margin:0 8px;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/elasticsearch.svg" style="margin:0 8px;" />
-    <img height="20" src="https://cdn.worldvectorlogo.com/logos/metabase.svg" style="margin:0 8px;" />
-</div>
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,react,nextjs,aws,nginx,mongodb,mysql,kafka,elasticsearch,git&perline=13" alt="TypeScript, JavaScript, Node.js, NestJS, React, Next.js, AWS, Nginx, MongoDB, MySQL, Kafka, Elasticsearch, Git" />
+  </a>
+</p>
 
-<hr />
+---
 
-<h3>Open source projects</h3>
+### 📦 Open source
 
-<table>
-    <thead align="center">
-        <tr>
-            <td><b>Project name</b></td>
-            <td><b>Downloads</b></td>
-            <td><b>Stars</b></td>
-            <td><b>Issues</b></td>
-            <td><b>Pull requests</b></td>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-	        <td><a href="https://github.com/pedrosodre/nestjs-config-extended">nestjs-config-extended</a></td>
-            <td><img alt="Downloads" src="https://img.shields.io/npm/dt/nestjs-config-extended?style=flat-square"/></td>
-            <td><img alt="Stars" src="https://img.shields.io/github/stars/pedrosodre/nestjs-config-extended?style=flat-square"/></td>
-            <td><img alt="Issues" src="https://img.shields.io/github/issues/pedrosodre/nestjs-config-extended?style=flat-square"/></td>
-            <td><img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/pedrosodre/nestjs-config-extended?style=flat-square"/></td>
-        </tr>
-    </tbody>
-</table>
+| Project                                                                        | Description                                     | Downloads                                                                            | Stars                                                                                             |
+| ------------------------------------------------------------------------------ | ----------------------------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
+| [nestjs-config-extended](https://github.com/pedrosodre/nestjs-config-extended) | Extended configuration module for NestJS apps   | ![Downloads](https://img.shields.io/npm/dt/nestjs-config-extended?style=flat-square) | ![Stars](https://img.shields.io/github/stars/pedrosodre/nestjs-config-extended?style=flat-square) |
+| [pedrosodre](https://github.com/pedrosodre/pedrosodre)                         | This profile, also published as an npm CLI card | ![Downloads](https://img.shields.io/npm/dt/pedrosodre?style=flat-square)             | ![Stars](https://img.shields.io/github/stars/pedrosodre/pedrosodre?style=flat-square)             |
