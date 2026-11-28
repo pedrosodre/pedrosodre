@@ -30,9 +30,21 @@ An interactive business card with my links and contact info. Requires Node.js 22
 Technologies I work with day to day and keep studying:
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,react,nextjs,aws,nginx,mongodb,mysql,kafka,elasticsearch,git&perline=13" alt="TypeScript, JavaScript, Node.js, NestJS, React, Next.js, AWS, Nginx, MongoDB, MySQL, Kafka, Elasticsearch, Git" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=ts,js,kotlin,nodejs,nestjs,spring,react,nextjs,postgres,mysql,mongodb,kafka,elasticsearch,aws,nginx,git&perline=8" alt="TypeScript, JavaScript, Kotlin, Node.js, NestJS, Spring Boot, React, Next.js, PostgreSQL, MySQL, MongoDB, Kafka, Elasticsearch, AWS, Nginx, Git" />
+</p>
+
+#### 🤖 AI & LLMs
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/LiteLLM-1F2937?style=for-the-badge" alt="LiteLLM" />
+  <img src="https://img.shields.io/badge/Langfuse-0A60B5?style=for-the-badge" alt="Langfuse" />
+  <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google ADK" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
 </p>
 
 ---
@@ -42,4 +54,5 @@ Technologies I work with day to day and keep studying:
 | Project                                                                        | Description                                     | Downloads                                                                            | Stars                                                                                             |
 | ------------------------------------------------------------------------------ | ----------------------------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
 | [nestjs-config-extended](https://github.com/pedrosodre/nestjs-config-extended) | Extended configuration module for NestJS apps   | ![Downloads](https://img.shields.io/npm/dt/nestjs-config-extended?style=flat-square) | ![Stars](https://img.shields.io/github/stars/pedrosodre/nestjs-config-extended?style=flat-square) |
+| [nestjs-business-engine](https://github.com/pedrosodre/nestjs-business-engine) | Business rules engine for NestJS                | ![Downloads](https://img.shields.io/npm/dt/nestjs-business-engine?style=flat-square) | ![Stars](https://img.shields.io/github/stars/pedrosodre/nestjs-business-engine?style=flat-square) |
 | [pedrosodre](https://github.com/pedrosodre/pedrosodre)                         | This profile, also published as an npm CLI card | ![Downloads](https://img.shields.io/npm/dt/pedrosodre?style=flat-square)             | ![Stars](https://img.shields.io/github/stars/pedrosodre/pedrosodre?style=flat-square)             |
